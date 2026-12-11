@@ -20,9 +20,11 @@ npm install @unlayer/react-image-editor
 
 ## Usage
 
-Requires React >= 18.
+Requires React >= 18. In a React Server Components app such as Next.js App Router, keep the ref and callbacks in a Client Component as shown below.
 
 ```jsx
+'use client';
+
 import React, { useRef } from 'react';
 import ImageEditor from '@unlayer/react-image-editor';
 
